@@ -50,6 +50,7 @@ I believe in writing clean, reproducible, and high-performance code for scientif
 | Project | Focus | Stars |
 | --- | --- | --- |
 | [**head2field**](https://github.com/ayakacxy/head2field) | Structural MRI-based neural fields for subject-specific TES lead-field prediction | ![Stars](https://img.shields.io/github/stars/ayakacxy/head2field?style=flat-square) |
+| [**FastSPM**](https://github.com/ayakacxy/fastspm) | Standalone Python implementation of SPM 26.10.01 volumetric fMRI analysis (18×–93× faster, no MATLAB) | ![Stars](https://img.shields.io/github/stars/ayakacxy/fastspm?style=flat-square) |
 | [**Fast_ANTs**](https://github.com/ayakacxy/Fast_ANTs) | Accelerated ANTs medical image registration for CPU, Apple Metal, and CUDA | ![Stars](https://img.shields.io/github/stars/ayakacxy/Fast_ANTs?style=flat-square) |
 | [**dwi2cond-xp**](https://github.com/ayakacxy/dwi2cond-xp) | Cross-platform, FSL-free DTI-to-conductivity workflow for SimNIBS 4.6 | ![Stars](https://img.shields.io/github/stars/ayakacxy/dwi2cond-xp?style=flat-square) |
 | [**TIS_envelope**](https://github.com/ayakacxy/TIS_envelope) | Multi-backend maximum & directional TIS envelope solver on CPU and GPU | ![Stars](https://img.shields.io/github/stars/ayakacxy/TIS_envelope?style=flat-square) |
